@@ -1,4 +1,5 @@
 import Schedule from './Schedule';
+import HolidayNotice from './HolidayNotice';
 import styles from './Hours.module.scss';
 
 export default function Hours() {
@@ -7,6 +8,7 @@ export default function Hours() {
       <div className={styles.inner}>
         <div className={styles.block}>
           <h2>Hours</h2>
+          <HolidayNotice />
           <Schedule />
           <p className={styles.note}>
             Call ahead — appointments fill up fast. Walk-ins welcome if
