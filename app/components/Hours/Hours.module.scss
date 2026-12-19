@@ -159,3 +159,42 @@
     border: none;
   }
 }
+
+// Temporary holiday notice (see HolidayNotice.tsx)
+.holiday {
+  margin-bottom: g.$space-md;
+  padding: g.$space-sm;
+  background: g.$brown-deep;
+  color: g.$cream;
+  border-left: 4px solid g.$gold;
+  border-radius: 2px;
+
+  h3 {
+    font-family: var(--font-heading);
+    font-size: g.$text-lead;
+    color: g.$gold;
+    margin-bottom: 0.5rem;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.35rem 0;
+    font-family: var(--font-body);
+    font-size: g.$text-small;
+    border-top: 1px solid rgba(g.$cream, 0.15);
+
+    &:first-child {
+      border-top: 0;
+    }
+  }
+
+  strong {
+    white-space: nowrap;
+  }
+}
